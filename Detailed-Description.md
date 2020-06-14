@@ -1,7 +1,6 @@
-Yapay sinir ağını initialize etmek için
-
+To initialize artificial neural network:
 	NeuralNetwork(Corpus corpus, WordToVecParameter parameter)
 
-Sinir ağını eğitmek için ise
+To train neural network:
 
 	VectorizedDictionary train()
